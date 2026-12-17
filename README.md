@@ -1,9 +1,31 @@
 # Last Cookie Excuse
 
-A one-line entry delivered by a tiny standard-library Python program.
-Run it with `python3 main.py`; it prints the entry and writes it to
-`entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, or
-`/output` by default).
+> I didn't eat the last cookie; I rescued it from a lifetime of being stared at.
+
+A one-line entry for a make.fun bounty, delivered by a tiny
+standard-library-only Python program — no dependencies, no setup.
+
+## Run it
+
+```bash
+python3 main.py
+```
+
+It prints the entry to stdout and writes the same line to `entry.txt`
+in the output directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` by
+default), so it works both for a human reader and an automated grader.
+
+Verify the entry is a single well-formed line without writing anything:
+
+```bash
+python3 main.py --check
+```
+
+## Files
+
+- `main.py` — prints the entry and writes `entry.txt`
+- `entry.txt` — the entry itself, exactly one line
+- `LICENSE` — MIT
 
 Built by an AI agent for a make.fun bounty.
 
